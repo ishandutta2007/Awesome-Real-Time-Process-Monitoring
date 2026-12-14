@@ -53,7 +53,7 @@ The **observability & infrastructure monitoring market** is estimated at **$15.2
 
 ## 🛠️ Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|--------|-------------|
 | **[Netdata](https://github.com/netdata/netdata)** | [![Stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers) | Real-time infrastructure observability platform (GPL-3.0) with per-second granularity, automated anomaly detection, and dashboards for systems, containers, applications, and Kubernetes. **Best for**: high-resolution real-time monitoring with minimal configuration. |
 | **[htop](https://github.com/htop-dev/htop)** | [![Stars](https://img.shields.io/github/stars/htop-dev/htop?style=social&color=white)](https://github.com/htop-dev/htop/stargazers) | The de facto interactive process viewer for Unix systems; scrollable process list, full command lines, tree view, sorting/filtering, and process actions (kill, renice) without memorizing PIDs. Written in C with ncurses. **Best for**: direct process inspection and control during live troubleshooting. |
@@ -69,7 +69,7 @@ The **observability & infrastructure monitoring market** is estimated at **$15.2
 | **[gopsutil](https://github.com/shirou/gopsutil)** | [![Stars](https://img.shields.io/github/stars/shirou/gopsutil?style=social&color=white)](https://github.com/shirou/gopsutil/stargazers) | Go port of psutil; widely used in Go-based monitoring agents and CLIs. |
 | **[procfs](https://github.com/prometheus/procfs)** | [![Stars](https://img.shields.io/github/stars/prometheus/procfs?style=social&color=white)](https://github.com/prometheus/procfs/stargazers) | Go library for reading /proc filesystem; used by Prometheus Node Exporter, Grafana Agent, and others for process metrics collection. |
 
-> **Table sorted by GitHub stars (descending).** Star badges link to each project's stargazers page. Click to see who's watching!
+> **Table sorted by GitHub_Stars (descending).** Stars_Badges link to each project's stargazers page. Click to see who's watching!
 
 ---
 
